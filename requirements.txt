@@ -1,0 +1,13 @@
+# Databricks Runtime includes pyspark, mlflow, delta, etc.
+# These are additional dependencies for the evaluation pipeline.
+
+langchain>=0.3.0
+langchain-community>=0.3.0
+langchain-text-splitters>=0.3.0
+databricks-vectorsearch>=0.40
+databricks-sdk>=0.30.0
+ragas>=0.2.0
+datasets>=2.0.0
+tiktoken>=0.7.0
+unstructured>=0.15.0
+sentence-transformers>=3.0.0
